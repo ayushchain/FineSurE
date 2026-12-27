@@ -16,7 +16,7 @@ The structure of the projects:
 - finesure: the code to run our FineSurE method to evaluate the summary generated from language models
 
 ## Highlight
-**FineSurE** is a *multi-dimensional*, *fine-grained* automated evaluation framework for text summarization. It covers there distinctive evaluation dimensions, namely faithfulness, completeness, and conciseness. These dimensions are crucial to assess the capability of modern language models in summarization, as they are susceptible to incorrect statement, information omission, and verbosity.
+**FineSurE** is a *multi-dimensional*, *fine-grained* automated evaluation framework for text summarization. It covers three distinctive evaluation dimensions, namely faithfulness, completeness, and conciseness. These dimensions are crucial to assess the capability of modern language models in summarization, as they are susceptible to incorrect statement, information omission, and verbosity.
 
 FineSurE framework breaks down a complicate evaluation process into ```two simple human-like evaluation tasks``` using LLMs. 
 
@@ -25,13 +25,13 @@ FineSurE framework breaks down a complicate evaluation process into ```two simpl
 - **Keyfact Alignment:** This is an alignment task of matching each keyfact into the summary sentences from which the keyfact is inferable. Given a pari of keyfact list and model summary, the output should be the binary label (whether inferable or not) an dth elist of line numbers of all summary sentences matched for each keyfact.
 
 
-## Running FineSurE on Model Summareis
+## Running FineSurE on Model Summaries
 
 We take sample datasets with 10 examples for fact-checking and keyfact-alignment tasks, respectively.
 
-Please replace the ```openai api key``` with your api key in ```finesure/fact-checking.py``` and ```finesure/keyfact-alignmnet.py```.
+Please replace the ```openai api key``` with your api key in ```finesure/fact-checking.py``` and ```finesure/keyfact-alignment.py```.
 
-#### Runnining Command:
+#### Running Command:
 ```bash
 cd CodeRelease
 python finesure/fact-checking.py [input-path] [output-folder]
@@ -40,7 +40,7 @@ python finesure/fact-checking.py [input-path] [output-folder]
 python finesure/fact-checking.py dataset/frank/frank-data-sample-10.json result/fact-checking
 ```
 
-#### Runnining Command:
+#### Running Command:
 ```bash
 cd CodeRelease
 python finesure/keyfact-alignment.py [input-path] [keyfact-path] [output-folder]
@@ -121,7 +121,7 @@ Computer Science and engineering
 
 National Institute of Technology, Patna (NITP)
 
-[Github profile](https://github.com/adarsh-2011)           [Linkdin](https://www.linkedin.com/in/adarsh-srivastava-10a783257/)
+[Github profile](https://github.com/adarsh-2011)           [LinkedIn](https://www.linkedin.com/in/adarsh-srivastava-10a783257/)
 
 ## Contact
 
