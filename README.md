@@ -18,7 +18,7 @@ The structure of the projects:
 ## Highlight
 **FineSurE** is a *multi-dimensional*, *fine-grained* automated evaluation framework for text summarization. It covers three distinctive evaluation dimensions, namely faithfulness, completeness, and conciseness. These dimensions are crucial to assess the capability of modern language models in summarization, as they are susceptible to incorrect statement, information omission, and verbosity.
 
-FineSurE framework breaks down a complicate evaluation process into ```two simple human-like evaluation tasks``` using LLMs. 
+FineSurE framework breaks down a complicated evaluation process into ```two simple human-like evaluation tasks``` using LLMs. 
 
 - **Fact Checking:** This is a task of solving a categorization problem involving nine categories. These include the seven factuality errors, along with an additional category "other error" for error outside the seven errors, and an additional category "no error" for cases whether no error was detected. Given a pair of input text and model summary, the LLM is expected to output the error type classified into one of the nine categories for each sentence along with a concise reason.
   
@@ -113,7 +113,7 @@ Computer Science and Engineering
 
 National Institute of Technology, Patna (NITP)
 
-[Github profile](https://github.com/ayushchain)           [LinkedIn](https://www.linkedin.com/in/ayushchain08)
+[GitHub profile](https://github.com/ayushchain)           [LinkedIn](https://www.linkedin.com/in/ayushchain08)
 
 Adarsh Srivastava
 
@@ -121,7 +121,7 @@ Computer Science and engineering
 
 National Institute of Technology, Patna (NITP)
 
-[Github profile](https://github.com/adarsh-2011)           [LinkedIn](https://www.linkedin.com/in/adarsh-srivastava-10a783257/)
+[GitHub profile](https://github.com/adarsh-2011)           [LinkedIn](https://www.linkedin.com/in/adarsh-srivastava-10a783257/)
 
 ## Contact
 
